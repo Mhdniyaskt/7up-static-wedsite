@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+}
+.header{
+    
+    background-color: #01D3C6;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height:115px ;
+    justify-content: space-between;
+}
+.header_left img {
+    width: 90px;
+    display: flex;
+    margin-left: 25px;
+}
+.header_right{
+    display: flex;
+    align-items: center;
+    margin-right: 70px;
+
+    gap: 5px;
+}
+.header_right a{
+   
+     text-decoration: none;
+    color: #fff;
+    font-family: "Korolev";
+    font-weight: 500;
+    font-size: 22px;
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-right: 25px;
+
+
+     
+}
+
+.header_right img{
+    width: 28px;
+}
+
+ img{
+    width: 100%;
+}
+.container1{
+    position: relative;
+    margin-bottom: -10px;
+
+}
+.text-banner1{
+    position: absolute;
+    top: 33%;
+    left: 5%;
+    color: white;
+}
+.text-banner-h1{
+    text-transform: uppercase;
+    font-family: 'Korolev Rounded', sans-serif;
+
+    font-size: 4.2vw;
+    font-weight: 800;
+    line-height: 74px;
+    margin-bottom: 32px;
+}
+.text-banner1 a{
+    text-decoration: none;
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 10px 43px;
+    font-size: 0.9rem;
+    font-family: 'korolev';
+    color: #ffff;
+}
+.text-banner2{
+    position: absolute;
+    top: 40%;
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+.recipes-text-data{
+    width: 45%;
+    margin: auto;
+   
+    background-color: rgba(10, 91, 43, 0.8);
+    border-radius: 100px;
+    padding: 10px 0 43px 0;
+}
+.container2{
+position: relative;
+ margin-bottom: -10px;
+}
+a{
+    text-decoration: none;
+}
+.text-p {
+    margin-bottom: 20px;
+    font-family: 'korolev';
+    font-size: 16px;
+    line-height: 2.8vh;
+    padding: 6px 25px;
+}
+.button-banner3 {
+    
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 7px 36px;
+    font-size: 15px;
+    color: white;
+    font-size: 19px;
+    font-family: 'korolev';
+}
+.footer{
+    background-color: #3F3E3F;
+    float: left;
+    justify-content: center;
+    display: flex;
+     flex-wrap: wrap;
+     
+     
+}
+
+.footer_content1{
+    align-items: center;
+    
+}
+.footer_content1 ul{
+    display: flex;
+    margin-top: 15px;
+
+    color: #fff;
+    gap: 15px;
+    text-decoration: none;
+    list-style-type: none;
+      font-family: 'Korolev', sans-serif;
+      cursor: pointer;
+      font-size: small;
+
+}
+.footer_content2{
+    margin-top: 25px;
+}
+.footer_content2 p{
+    color: #fff;
+     margin-bottom: 75px;
+     font-size: small;
+     margin-left: 100px;
+
+   
+
+}
+
+.text-banner-h3{
+    text-transform: uppercase;
+    font-family: 'korolev';
+        font-size: 36px;
+}
+.recipes-text{
+    margin-bottom: 20px;
+    font-family: 'korolev';
+    font-size: 16px;
+    line-height: 2.8vh;
+    padding: 6px 25px;
+}
+
+.footer_content1 ul a{
+    text-decoration: none;
+    
+}
+
+   
